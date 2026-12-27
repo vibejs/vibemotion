@@ -14,5 +14,5 @@
     "types": ["node"]
   },
   "include": ["src", "test", "*.config.ts"],
-  "exclude": ["test/presence.test.ts"]
+  "exclude": ["test/presence.test.ts", "test/render.test.ts"]
 }

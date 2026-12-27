@@ -1,0 +1,9 @@
+<script setup lang="ts">
+import ListFixture from './ListFixture.vibe';
+import PresenceFixture from './PresenceFixture.vibe';
+</script>
+
+<template>
+  <ListFixture :items="['a', 'b']" />
+  <PresenceFixture show />
+</template>

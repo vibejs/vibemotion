@@ -2,7 +2,7 @@
 
 ## Installation and quick start
 
-Install `@usevibejs/motion` with `@usevibejs/ui@^0.1.0`. Compile `.vibe` components
+Install `@usevibejs/motion` with `@usevibejs/ui@^0.2.0`. Compile `.vibe` components
 with the **same version** of `@usevibejs/compiler` as UI. The adapter pins Motion
 14.6.0; do not alias it to React or Vue entry points. See the [README](../README.md)
 for a complete component. No plugin installation or directive registration is needed.

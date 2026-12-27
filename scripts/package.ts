@@ -27,9 +27,9 @@ await writeFile(
     type: 'module',
     dependencies: {
       '@usevibejs/motion': `file:./${tarball}`,
-      '@usevibejs/ui': '0.1.0',
-      '@usevibejs/compiler': '0.1.0',
-      vite: '8.3.4',
+      '@usevibejs/ui': '0.2.0',
+      '@usevibejs/compiler': '0.2.0',
+      vite: '8.3.8',
       typescript: '7.0.2',
     },
   }),
