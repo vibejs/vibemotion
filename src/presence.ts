@@ -378,7 +378,7 @@ export function usePresenceList<T, const V extends string = string>(
   return {
     items,
     bind(k, value) {
-      if (disposed) return;
+      if (disposed || typeof window === 'undefined') return;
       if (!(value instanceof HTMLElement || value instanceof SVGElement)) {
         // `null` when the element is removed: forget it once the entry is gone.
         if (!items.value.some((entry) => entry.key === k)) elements.delete(k);

@@ -41,6 +41,7 @@ function bindTargets(
   extra?: () => unknown,
 ): () => void {
   requireScope();
+  if (typeof window === 'undefined') return () => {};
   let cleanup: (() => void) | undefined;
   const stopWatch = watch(
     () => [...targets.map((t) => (t === undefined ? undefined : toValue(t))), extra?.()],

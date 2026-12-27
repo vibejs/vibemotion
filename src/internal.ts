@@ -36,6 +36,8 @@ export function bindElement<E extends Element>(
   setup: (element: E) => (() => void) | void,
 ): () => void {
   requireScope();
+  // A server render has elements, but not the browser APIs that Motion calls.
+  if (typeof window === 'undefined') return () => {};
   let cleanup: (() => void) | void;
   let active = true;
   const release = () => {
