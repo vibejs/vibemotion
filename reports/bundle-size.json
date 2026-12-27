@@ -27,16 +27,16 @@
     },
     {
       "name": "gestures",
-      "bytes": 120479,
-      "gzip": 39169,
-      "brotli": 35057,
+      "bytes": 120513,
+      "gzip": 39181,
+      "brotli": 35082,
       "modules": 207
     },
     {
       "name": "full",
-      "bytes": 171567,
-      "gzip": 57183,
-      "brotli": 50618,
+      "bytes": 171654,
+      "gzip": 57198,
+      "brotli": 50736,
       "modules": 267
     }
   ]
