@@ -1,7 +1,7 @@
 {
   "name": "@usevibejs/motion",
   "version": "0.1.1",
-  "description": "Animations, springs, gestures, scroll, layout and presence for vibe.js, powered by Motion.",
+  "description": "Animations, springs, gestures, scroll, layout and presence for vibe.js, powered by Motion. Experimental.",
   "keywords": [
     "animation",
     "gestures",
