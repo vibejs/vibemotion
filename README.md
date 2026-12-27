@@ -2,6 +2,8 @@
 
 **Animations, springs, gestures, scroll, layout and presence for vibe.js, powered by Motion.**
 
+> **Experimental.** For now this library only gets security fixes, fixes for data loss, and support for new vibe.js versions.
+
 `@usevibejs/motion` provides native [vibe.js](https://vibejs.org) composables for Motion's
 JavaScript engine. Reactive targets, springs, values, gestures, scroll, retained exits and shared
 layout transitions. ESM, strict TypeScript, MIT. No React or Vue runtime.
